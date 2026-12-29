@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天气衣帽间</title>
+<meta name="description" content="把自己的衣服挂进衣橱，按当天天气挑出合适的衣服。天气衣帽间支持页面。">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+:root{--ink:#14181D;--mute:#5F666F;--line:rgba(17,17,17,.12);--accent:#C2267A;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+:lang(ja) body,body:lang(ja){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;word-break:normal;line-break:strict}
+body:lang(zh-Hans){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;word-break:normal}
+a{color:inherit;text-decoration-color:rgba(17,17,17,.3);text-underline-offset:4px}
+a:hover{text-decoration-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-top:20px!important}
+.brand{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:17px;text-decoration:none}
+.brand img{width:34px;height:34px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14px}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--mute);text-decoration:none}
+nav a[aria-current]{color:var(--ink);font-weight:700}
+.rail{background:url(../rail.png) repeat-x 0 0/1px 100%;margin:20px -24px 0}
+.rail img{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.28;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:20px;line-height:1.4;letter-spacing:-.01em;margin:0 0 14px}
+h3{font-size:16px;line-height:1.5;margin:0 0 4px}
+p{margin:0}
+.lead{color:var(--mute);font-size:17px;margin-top:14px;max-width:32em}
+main section{margin-top:64px}
+.mail{display:inline-block;margin-top:8px;font-size:min(20px,5.4vw);font-weight:700;overflow-wrap:anywhere}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 48px}
+.qa p{color:var(--mute)}
+footer{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;margin-top:72px!important;padding-top:14px!important;padding-bottom:40px!important;font-size:14px;color:var(--mute)}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+footer span{margin-left:auto}
+p>.todo:only-child{display:inline-block;margin-top:10px}
+.todo{background:#FFF1C9;border-radius:6px;padding:1px 8px;font-weight:600;color:var(--ink)}
+.policy{max-width:720px}
+.policy h1{font-size:clamp(26px,4.4vw,34px);margin-top:36px}
+.policy .date{color:var(--mute);font-size:14px;margin:8px 0 24px}
+.policy section{margin-top:44px}
+.policy section>p+p,.policy section>div+p,.policy section>div+div{margin-top:18px}
+.policy section>div{border-top:1px solid var(--line);padding-top:14px}
+@media(min-width:900px){
+ .hero{display:grid;grid-template-columns:1fr 460px;column-gap:40px;align-items:end;position:relative}
+ .hero .rail{grid-column:2;margin:20px 0 0;background:none}
+ .hero .words{grid-column:1;grid-row:1;padding-bottom:96px}
+ .hero h1{font-size:36px}
+ .band{background:url(../rail.png) repeat-x 0 20px/1px 469.4px}
+}
+</style>
+</head>
+<body lang="zh-Hans">
+<header class="wrap"><a class="brand" href="../zh/"><img src="../logo.svg" alt="">天气衣帽间</a><nav><a href="../" lang="ko" hreflang="ko">한국어</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a></nav></header>
+<main>
+<div class="band"><div class="hero wrap">
+<div class="rail"><img src="../rack.webp" width="780" height="796" alt="衣杆上并排挂着的外套、毛衣、裤子、鞋子和帽子"></div>
+<div class="words"><h1>衣架上，<br>只挂适合今天的衣服。</h1><p class="lead">拍下衣服挂进衣橱，应用会按天气挑出合适的衣服。</p></div>
+</div></div>
+<div class="wrap">
+<section><h2>联系我们</h2><p>有疑问或遇到问题，请发邮件给我们。通常会在2至3天内回复。</p><p><a class="mail" href="mailto:weatherroom09@gmail.com?subject=%E5%A4%A9%E6%B0%94%E8%A1%A3%E5%B8%BD%E9%97%B4%20%E5%92%A8%E8%AF%A2">weatherroom09@gmail.com</a></p></section>
+<section><h2>常见问题</h2><div class="qa"><div><h3>找不到添加的衣服</h3><p>“今天”只挂适合当天天气的衣服。添加过的衣服都在“衣橱”里。</p></div><div><h3>显示的是别处的天气</h3><p>未允许定位时，会显示大城市的天气。请在 iPhone 的“设置”中为天气衣帽间开启定位。</p></div><div><h3>7天免费期结束后会扣费吗？</h3><p>不会自动扣费。最先挂上的10件衣服可以继续使用，其余会锁定，但不会删除。</p></div><div><h3>如何取消订阅？</h3><p>在应用菜单中点“管理订阅”即可取消。只删除应用不会取消订阅。</p></div><div><h3>换手机后会怎样？</h3><p>衣服只保存在添加时所用的 iPhone 上，不会转移到新手机。订阅可以延续：使用同一个 Apple 账户，在菜单中点“恢复购买”。</p></div><div><h3>想删除衣服</h3><p>在“衣橱”中点两次衣服，就会出现“删除”。删除后无法恢复。</p></div></div></section>
+</div>
+</main>
+<footer class="wrap"><a href="../zh/privacy/">隐私政策</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款</a><span>© 2026 天气衣帽间</span></footer>
+</body>
+</html>

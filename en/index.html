@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather Room</title>
+<meta name="description" content="Hang your own clothes and see the ones that suit the weather. Weather Room support.">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+:root{--ink:#14181D;--mute:#5F666F;--line:rgba(17,17,17,.12);--accent:#C2267A;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+:lang(ja) body,body:lang(ja){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;word-break:normal;line-break:strict}
+body:lang(zh-Hans){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;word-break:normal}
+a{color:inherit;text-decoration-color:rgba(17,17,17,.3);text-underline-offset:4px}
+a:hover{text-decoration-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-top:20px!important}
+.brand{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:17px;text-decoration:none}
+.brand img{width:34px;height:34px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14px}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--mute);text-decoration:none}
+nav a[aria-current]{color:var(--ink);font-weight:700}
+.rail{background:url(../rail.png) repeat-x 0 0/1px 100%;margin:20px -24px 0}
+.rail img{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.28;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:20px;line-height:1.4;letter-spacing:-.01em;margin:0 0 14px}
+h3{font-size:16px;line-height:1.5;margin:0 0 4px}
+p{margin:0}
+.lead{color:var(--mute);font-size:17px;margin-top:14px;max-width:32em}
+main section{margin-top:64px}
+.mail{display:inline-block;margin-top:8px;font-size:min(20px,5.4vw);font-weight:700;overflow-wrap:anywhere}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 48px}
+.qa p{color:var(--mute)}
+footer{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;margin-top:72px!important;padding-top:14px!important;padding-bottom:40px!important;font-size:14px;color:var(--mute)}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+footer span{margin-left:auto}
+p>.todo:only-child{display:inline-block;margin-top:10px}
+.todo{background:#FFF1C9;border-radius:6px;padding:1px 8px;font-weight:600;color:var(--ink)}
+.policy{max-width:720px}
+.policy h1{font-size:clamp(26px,4.4vw,34px);margin-top:36px}
+.policy .date{color:var(--mute);font-size:14px;margin:8px 0 24px}
+.policy section{margin-top:44px}
+.policy section>p+p,.policy section>div+p,.policy section>div+div{margin-top:18px}
+.policy section>div{border-top:1px solid var(--line);padding-top:14px}
+@media(min-width:900px){
+ .hero{display:grid;grid-template-columns:1fr 460px;column-gap:40px;align-items:end;position:relative}
+ .hero .rail{grid-column:2;margin:20px 0 0;background:none}
+ .hero .words{grid-column:1;grid-row:1;padding-bottom:96px}
+ .hero h1{font-size:36px}
+ .band{background:url(../rail.png) repeat-x 0 20px/1px 469.4px}
+}
+</style>
+</head>
+<body lang="en">
+<header class="wrap"><a class="brand" href="../en/"><img src="../logo.svg" alt="">Weather Room</a><nav><a href="../" lang="ko" hreflang="ko">한국어</a><a href="../en/" lang="en" hreflang="en" aria-current="page">English</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></nav></header>
+<main>
+<div class="band"><div class="hero wrap">
+<div class="rail"><img src="../rack.webp" width="780" height="796" alt="Coats, knits, trousers, shoes and hats hanging side by side on a rail"></div>
+<div class="words"><h1>Your clothes,<br>picked by the weather.</h1><p class="lead">Take photos of your clothes and hang them in your closet. Weather Room shows the ones that suit the day.</p></div>
+</div></div>
+<div class="wrap">
+<section><h2>Contact</h2><p>Send us a question or a problem. We usually reply within 2 to 3 days.</p><p><a class="mail" href="mailto:weatherroom09@gmail.com?subject=Weather%20Room%20support">weatherroom09@gmail.com</a></p></section>
+<section><h2>Common questions</h2><div class="qa"><div><h3>I can't see something I added</h3><p>“Today” only shows clothes that suit the weather. Everything you added is in “Closet”.</p></div><div><h3>The weather is for another city</h3><p>Without location access, the app shows a major city. Turn on location for Weather Room in your iPhone's Settings.</p></div><div><h3>Am I charged after the 7 free days?</h3><p>No. You keep using the first 10 clothes you added, and the rest are locked. Nothing is deleted.</p></div><div><h3>How do I cancel my subscription?</h3><p>Open the menu in the app and tap “Manage”. Deleting the app does not cancel your subscription.</p></div><div><h3>What happens if I change phones?</h3><p>Your clothes are stored only on the iPhone you added them on and do not move to a new one. Your subscription does: use the same Apple account and tap “Restore” in the menu.</p></div><div><h3>How do I delete something?</h3><p>In “Closet”, tap the item twice, then tap “Delete”. This cannot be undone.</p></div></div></section>
+</div>
+</main>
+<footer class="wrap"><a href="../en/privacy/">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a><span>© 2026 Weather Room</span></footer>
+</body>
+</html>
